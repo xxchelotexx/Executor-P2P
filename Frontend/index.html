@@ -52,6 +52,9 @@
                 <button onclick="toggleExchange('mexc')" id="filtro-mexc" class="exchange-filter px-3 py-1.5 rounded-lg border border-emerald-500 bg-emerald-500/20 text-emerald-400 text-xs font-medium flex items-center gap-2 transition hover:bg-slate-700">
                     <img src="img/mexc.png" alt="MEXC" class="h-5 w-auto object-contain"> 
                 </button>
+                <button onclick="toggleExchange('okx')" id="filtro-okx" class="exchange-filter px-3 py-1.5 rounded-lg border border-emerald-500 bg-emerald-500/20 text-emerald-400 text-xs font-medium flex items-center gap-2 transition hover:bg-slate-700">
+                    <img src="img/okx.png" alt="OKX" class="h-5 w-auto object-contain"> 
+                </button>
             </div>
         </div>
 
@@ -306,7 +309,7 @@
         let tiempoRestante = 8;
         let timerInterval = null;
 
-        const todosLosExchanges = ['binance', 'bybit', 'bitget', 'bingx', 'mexc'];
+        const todosLosExchanges = ['binance', 'bybit', 'bitget', 'bingx', 'mexc', 'okx'];
         let exchangesSeleccionados = new Set(todosLosExchanges);
 
         function convertirUtcAUltimaHora(fechaStr, horaStr) {
@@ -700,6 +703,7 @@
                 else if (ex.includes('bitget')) imagenSrc = 'img/bitget.png';
                 else if (ex.includes('bingx')) imagenSrc = 'img/bingx.png';
                 else if (ex.includes('mexc')) imagenSrc = 'img/mexc.png';
+                else if (ex.includes('okx')) imagenSrc = 'img/okx.png';
 
                 let badgeExchange = imagenSrc 
                     ? `<img src="${imagenSrc}" alt="${item.exchange}" class="h-5 w-auto object-contain inline-block mx-auto" title="${item.exchange}">` 
