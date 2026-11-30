@@ -86,6 +86,11 @@ EXCHANGES_CONFIG = [
         "nombre": "bitget",
         "coleccion_precios": db_source["BGT_PRICE"],
         "coleccion_ordenes": db_target["1EXECUTED_ORDERS"]
+    },
+    {
+        "nombre": "okx",
+        "coleccion_precios": db_source["OKX_PRICE"],
+        "coleccion_ordenes": db_target["1EXECUTED_ORDERS"]
     }
 ]
 
